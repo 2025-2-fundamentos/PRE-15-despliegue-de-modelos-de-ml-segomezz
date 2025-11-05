@@ -39,3 +39,4 @@ retorne el precio de la casa
 
 ![house-predictor](https://github.com/jdvelasq/PRE_sklearn_despliegue_de_modelos/main/house_predictor.png)
 
+ 
